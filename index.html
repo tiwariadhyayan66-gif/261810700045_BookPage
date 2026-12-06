@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PageNest | Sample Bookstore Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    footer {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body id="top">
+  <header id="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">A LITTLE HOME FOR BIG IDEAS</p>
+      <h1>PageNest</h1>
+      <p class="tagline">Your imaginary corner for good books.</p>
+      <div class="header-note" aria-label="Practice page notice">
+        <span>Curious minds welcome</span>
+        <span>Sample storefront only</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <nav class="page-nav" aria-label="Page navigation">
+      <a href="#about">Our story</a>
+      <a href="#featured-books">Featured books</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="about-section" aria-labelledby="about-heading">
+      <p class="section-kicker">A NOTE FROM THE BOOKSHELF</p>
+      <h2 id="about-heading">About the Store</h2>
+      <p class="about-copy">PageNest is a cozy little idea for readers who love to learn, imagine and explore. <strong>Free delivery on your 1<sup>st</sup> order.</strong> A good book is <em>always</em> a good friend.</p>
+      <p class="hindi-line"><i lang="hi">Pustak hi sachcha mitra hai</i></p>
+      <p class="practice-note"><em>This is a practice page and <strong>does not sell real books</strong>.</em></p>
+      <div class="about-actions">
+        <a class="button button-primary" href="#featured-books">Browse Books <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <a class="button button-secondary" href="#featured-books">View Offers <i class="fa-solid fa-tag" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section id="featured-books" class="featured-section" aria-labelledby="featured-heading">
+      <div class="section-heading-row">
+        <p class="section-kicker">HANDPICKED FOR PRACTICE</p>
+        <span class="shelf-count">03 titles · sample prices</span>
+      </div>
+      <h2 id="featured-heading">Featured Books</h2>
+      <div class="book-list">
+        <div class="book-card">
+          <p class="book-category">START HERE</p>
+          <h3><i class="fa-solid fa-book-open" aria-hidden="true"></i> The Little Coder</h3>
+          <p>A friendly first step into the world of code.</p>
+          <b class="book-price">₹ 199</b>
+        </div>
+        <div class="book-card">
+          <p class="book-category">SCIENCE MADE SIMPLE</p>
+          <h3><i class="fa-solid fa-flask" aria-hidden="true"></i> Chemistry Made Easy</h3>
+          <p>A clear companion for H<sub>2</sub>SO<sub>4</sub> and the elements around us.</p>
+          <b class="book-price">₹ 249</b>
+        </div>
+        <div class="book-card">
+          <p class="book-category">A LITTLE WONDER</p>
+          <h3 style="color: #1e5f64;"><i class="fa-solid fa-shapes" aria-hidden="true"></i> Maths Magic</h3>
+          <p>Make patterns come alive with x<sup>3</sup> + y<sup>3</sup>.</p>
+          <b class="book-price">₹ 179</b>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="contact-card">
+        <div>
+          <p class="section-kicker">SAY HELLO</p>
+          <h2 id="contact-heading">Contact</h2>
+          <p class="contact-intro">Questions about this sample shelf? Reach our imaginary team.</p>
+        </div>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:books@example.com">books@example.com</a></li>
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:0000000000">00000 00000</a></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Shop No. 0</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© PageNest — practice page by Adhyayan Tiwari.</p>
+    <a href="#top" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+  </footer>
+
+  <!-- DevTools: The inline color wins because inline styles outrank the matching style.css rule in the cascade; the edited padding disappeared after refresh because DevTools changes are temporary and were not saved to style.css. -->
+</body>
+</html>
